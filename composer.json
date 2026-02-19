@@ -1,0 +1,20 @@
+{
+    "name": "vortex/meteo",
+    "description": "StarWeather Meteorological Intelligence Engine",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "creyt2012",
+            "email": "mortarcloud@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "Vortex\\Meteo\\": "src/"
+        }
+    }
+}
